@@ -1,0 +1,11 @@
+iso/
+extracted/
+decomp/
+scratch/
+third_party/
+work/
+game/
+dist/
+wrapper/build/
+__pycache__/
+*.pyc
